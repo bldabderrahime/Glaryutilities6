@@ -1,2 +1,4 @@
 # Glaryutilities6
-free licence key
+
+
+9999-9FBF-7989-9999
